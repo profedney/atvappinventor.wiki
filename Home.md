@@ -15,7 +15,7 @@ Link : https://github.com/AlissonED/atividade-app
 * Victor Baccon,
 * Ruan leitinhow,
 
-link : https://github.com/maninhomarcos/app-inventor
+https://maninhomarcos.github.io/app-inventor/
 
 
 ### Grupo 13
