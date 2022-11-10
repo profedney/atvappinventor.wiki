@@ -22,6 +22,8 @@ Cartão de natal:https://github.com/notehg/cart-o-de-natal/raw/main/natas.apk
 
 
 Link : https://github.com/AlissonED/atividade-app Link Download - https://github.com/AlissonED/atividade-app/raw/main/HelloPurr.apk
+cartão de Natal - https://github.com/AlissonED/atividade-app/raw/main/cartao_de_natal.apk
+
 
 ### Grupo 5: 
 * Marcos André,
