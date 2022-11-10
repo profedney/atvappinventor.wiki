@@ -41,7 +41,8 @@ cartão de Natal - https://github.com/AlissonED/atividade-app/raw/main/cartao_de
 * Lucas Cavalcante
 * Mickael Sousa
 https://github.com/tai26006/gp13.git
-app1 https://github.com/tai26006/gp13/raw/main/HelloPurr.apk
+app1 https://github.com/tai26006/gp13/raw/main/HelloPurr.apk 
+app2 https://github.com/tai26006/gp13/raw/main/cartao_natal.apk
 
 ### grupo 23
 * WENDELL
