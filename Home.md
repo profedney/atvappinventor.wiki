@@ -42,8 +42,6 @@ https://github.com/tai26006/gp13.git
 
 link:https://github.com/adisonmarques/APP
 
-1. APP: 1. https://github.com/adisonmarques/APP/raw/main/HelloPurr.apk
-
 # Grupo 4:
 * Jonatas
 * Marcos Coutinho
@@ -51,7 +49,7 @@ link:https://github.com/adisonmarques/APP
 
 * Olá mundo Apk link:https://github.com/jjonatasx/Atividade-10-11/upload
 :)
-* APP Link:https://github.com/jjonatasx/Atividade-10-11/archive/refs/heads/main.zip
+* APP Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/HelloPurr.apk
 
 ### professor Edney:
 * ola mundo gato chato: https://github.com/profedney/atvappinventor/raw/main/HelloPurr.apk
