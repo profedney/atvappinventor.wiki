@@ -18,5 +18,6 @@ Link : https://github.com/AlissonED/atividade-app
 link : https://github.com/maninhomarcos/app-inventor
 
 ### grupo 23
-ADISON,KAIQUE,RAMON,WENDELL,YASMIN
+WENDELL,YASMIN,KAIQUE,RAMON,ADISON
+
 link:https://github.com/adisonmarques/APP
