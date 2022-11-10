@@ -32,6 +32,7 @@ cartão de Natal - https://github.com/AlissonED/atividade-app/raw/main/cartao_de
 
 * olá mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
 * app n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
+* app n°2 link: https://github.com/maninhomarcos/app-inventor/raw/main/cartao_de_natal.apk
 
 ### Grupo 13
 
