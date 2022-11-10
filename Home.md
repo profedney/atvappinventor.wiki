@@ -9,8 +9,8 @@ Fernando,
 Vinicius
 
 ### Grupo 5: 
-Marcos André
-Victor Baccon
+Marcos André,
+Victor Baccon,
 Ruan leitinho
 
 # grupo 23
