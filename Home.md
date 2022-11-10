@@ -8,7 +8,7 @@
 * Fernando
 * Vinicius
 
-Link:https://github.com/AlissonED/atividade-app
+Link : https://github.com/AlissonED/atividade-app
 
 ### Grupo 5: 
 Marcos André,
