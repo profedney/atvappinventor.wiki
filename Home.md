@@ -9,7 +9,7 @@
 * Eduardo Marques;
 * Gabriela Balbino.
 
-Repositório:https://github.com/notehg/app-mobile/settings/pages
+Repositório:https://github.com/notehg/app-mobile
 Olá mundo Apk link:https://notehg.github.io/app-mobile/
 
 ### Grupo 6:
