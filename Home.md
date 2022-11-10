@@ -4,6 +4,6 @@
 
 ### Grupo1: integrantes:
 ### Grupo 6:
-Alisson
-Fernando
+Alisson,
+Fernando,
 Vinicius
