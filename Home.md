@@ -6,7 +6,7 @@
 ### Grupo 6:
 * Alisson
 * Fernando
-* Vinicius
+* Vinicius Canetinha
 
 Link : https://github.com/AlissonED/atividade-app
 
