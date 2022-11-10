@@ -18,7 +18,7 @@ Olá mundo Apk link:https://notehg.github.io/app-mobile/
 * Vinicius Canetinha
 
 
-Link : https://github.com/AlissonED/atividade-app
+Link : https://github.com/AlissonED/atividade-app Link Download - https://github.com/AlissonED/atividade-app/raw/main/HelloPurr.apk
 
 ### Grupo 5: 
 * Marcos André,
