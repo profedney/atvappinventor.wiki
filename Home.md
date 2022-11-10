@@ -47,7 +47,7 @@ link:https://github.com/adisonmarques/APP
 * Marcos Coutinho
 * Rafael Pavani
 
-* Olá mundo Apk link:https://github.com/jjonatasx/Atividade-10-11/upload
+* Olá mundo Apk link:https://github.com/jjonatasx/Atividade-10-11
 :)
 * APP Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/HelloPurr.apk
 
