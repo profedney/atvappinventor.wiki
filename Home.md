@@ -52,4 +52,4 @@ link:https://github.com/adisonmarques/APP
 * APP Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/HelloPurr.apk
 
 ### professor Edney:
-* ola mundo gato chato: https://github.com/profedney/atvappinventor/raw/main/HelloPurr.apk
+* APP 1 - ola mundo gato chato: https://github.com/profedney/atvappinventor/raw/main/HelloPurr.apk
