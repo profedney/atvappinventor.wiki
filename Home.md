@@ -11,9 +11,9 @@
 Link : https://github.com/AlissonED/atividade-app
 
 ### Grupo 5: 
-Marcos André,
-Victor Baccon,
-Ruan leitinho
+* Marcos André,
+* Victor Baccon,
+* Ruan leitinho
 link : https://github.com/maninhomarcos/app-inventor
 
 ### grupo 23
