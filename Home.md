@@ -13,9 +13,17 @@ Link : https://github.com/AlissonED/atividade-app
 ### Grupo 5: 
 * Marcos André,
 * Victor Baccon,
-* Ruan leitinho,
+* Ruan leitinhow,
 
 link : https://github.com/maninhomarcos/app-inventor
+
+### Grupo 13
+
+Taís França
+Rafaela Gomes
+Lucas Cavalcante
+Mickael Sousa
+https://github.com/tai26006/gp13.git
 
 ### grupo 23
 * WENDELL
