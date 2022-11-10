@@ -16,7 +16,7 @@ Link : https://github.com/AlissonED/atividade-app
 * Ruan leitinhow,
 
 * olá mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
-app n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
+* app n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
 
 ### Grupo 13
 
