@@ -15,7 +15,7 @@ Link : https://github.com/AlissonED/atividade-app
 * Victor Baccon,
 * Ruan leitinhow,
 
-* olá mundo 1 apk https://maninhomarcos.github.io/app-inventor/
+* olá mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
 
 
 ### Grupo 13
