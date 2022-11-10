@@ -1,4 +1,4 @@
-# Atividade MIT APP Inverntor:
+* # Atividade MIT APP Inverntor:
 
 ## Grupos:
 
@@ -15,7 +15,7 @@ Link : https://github.com/AlissonED/atividade-app
 * Victor Baccon,
 * Ruan leitinhow,
 
-https://maninhomarcos.github.io/app-inventor/
+* olá mundo 1 apk https://maninhomarcos.github.io/app-inventor/
 
 
 ### Grupo 13
