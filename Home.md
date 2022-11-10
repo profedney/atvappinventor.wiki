@@ -17,6 +17,7 @@ Olá mundo Apk link:https://notehg.github.io/app-mobile/
 * Fernando
 * Vinicius Canetinha
 
+
 Link : https://github.com/AlissonED/atividade-app
 
 ### Grupo 5: 
@@ -29,10 +30,10 @@ Link : https://github.com/AlissonED/atividade-app
 
 ### Grupo 13
 
-Taís França
-Rafaela Gomes
-Lucas Cavalcante
-Mickael Sousa
+* Taís França
+* Rafaela Gomes
+* Lucas Cavalcante
+* Mickael Sousa
 https://github.com/tai26006/gp13.git
 
 ### grupo 23
