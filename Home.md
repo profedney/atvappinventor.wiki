@@ -2,7 +2,14 @@
 
 ## Grupos:
 
-### Grupo1: integrantes:
+### Grupo1:
+
+## Integrantes:
+* Felipe  Soares;
+* Eduardo Marques;
+* Gabriela Balbino.
+
+Repositório:https://github.com/notehg/app-mobile/settings/pages
 ### Grupo 6:
 * Alisson
 * Fernando
