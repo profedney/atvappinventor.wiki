@@ -35,10 +35,10 @@ https://github.com/tai26006/gp13.git
 
 link:https://github.com/adisonmarques/APP
 
-###Grupo 4:
-*Jonatas
-*Marcos Coutinho
-*Rafael Pavani
+# Grupo 4:
+* Jonatas
+* Marcos Coutinho
+* Rafael Pavani
 
 Link:https://github.com/jjonatasx/Atividade-10-11/upload
 :)
