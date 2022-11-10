@@ -8,19 +8,14 @@ Alisson,
 Fernando,
 Vinicius
 
-grupo 5: 
-marcos andré
-victor baccon
-ruan leitinho
+### Grupo 5: 
+Marcos André
+Victor Baccon
+Ruan leitinho
 
 # grupo 23
 ## ADISON 
 ## KAIQUE
-
-Grupo 4:
-Jonatas
-Marcos Roberto
-Rafael
 ## RAMON
 ## WENDELL
 ## YASMIN
