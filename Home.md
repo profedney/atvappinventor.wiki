@@ -72,3 +72,8 @@ link:https://github.com/adisonmarques/APP
 
 ### professor Edney:
 * APP 1 - ola mundo gato chato: https://github.com/profedney/atvappinventor/raw/main/HelloPurr.apk
+
+# Grupo 12
+* Gabriel Andrade
+
+* APP Hello Purr : https://github.com/Andrade1221/HelloPurr
