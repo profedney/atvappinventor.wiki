@@ -50,6 +50,7 @@ app2 https://github.com/tai26006/gp13/raw/main/cartao_natal.apk
 * KAIQUE
 * RAMON
 * ADISON
+* LUDMILA
 
 link:https://github.com/adisonmarques/APP
 
