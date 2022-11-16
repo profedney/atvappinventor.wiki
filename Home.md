@@ -73,7 +73,8 @@ link:https://github.com/adisonmarques/APP
 * APP apk BallBounce Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/BallBounce.apk
 
 ### professor Edney:
-* APP 1 - ola mundo gato chato: https://github.com/profedney/atvappinventor/raw/main/HelloPurr.apk
+* APP ola mundo gato chato: https://github.com/profedney/atvappinventor/raw/main/HelloPurr.apk
+* App DigitalDoodle - https://github.com/profedney/atvappinventor/raw/main/RabiscoDigital2.apk
 
 # Grupo 12
 * Gabriel Andrade
