@@ -30,6 +30,8 @@
 * Marcos André,
 * Victor Baccon,
 * Ruan leitinhow,
+* rafael
+* marcos coutinho
 
 * olá mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
 * app n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
