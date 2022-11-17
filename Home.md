@@ -82,6 +82,8 @@ link:https://github.com/adisonmarques/APP
 
 link tutorial dia 17/11/2022 : http://appinventor.mit.edu/explore/ai2/paintpot-part1
 
+* LousaDigital: https://github.com/profedney/atvappinventor/raw/main/RabiscoDigital3.apk
+
 # Grupo 12
 * Gabriel Andrade
 
