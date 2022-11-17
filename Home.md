@@ -33,9 +33,9 @@
 * rafael
 * marcos coutinho
 
-* olá mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
-* app n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
-* app n°2 link: https://github.com/maninhomarcos/app-inventor/raw/main/cartao_de_natal.apk
+1.  olá mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
+2.  app n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
+3.  app n°2 link: https://github.com/maninhomarcos/app-inventor/raw/main/cartao_de_natal.apk
 
 ### Grupo 13
 
