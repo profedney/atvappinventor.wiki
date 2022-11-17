@@ -14,6 +14,7 @@
 * Olá mundo Apk link:https:[/notehg.github.io/app-mobile///notehg.github.io/app-mobile/](https://github.com/notehg/app-mobile/raw/main/HelloPurr%20(1).apk)
 
 * Cartão de natal:https://github.com/notehg/cart-o-de-natal/raw/main/natas.apk
+* APP Desenho:https://github.com/notehg/desenho/raw/main/DigitalDoodle.apk
 
 ### Grupo 6:
 * Alisson
@@ -26,10 +27,6 @@
 3. cartão de Natal - https://github.com/AlissonED/atividade-app/raw/main/cartao_de_natal.apk
 4. Atividade BallBounce : https://github.com/AlissonED/atividade-app/raw/main/BallBounce.apk
 5. Jogo BallBouce : https://github.com/AlissonED/ballbouce-game/raw/main/BallBounce.apk 
-6. DigitalDoodle v1 : https://github.com/AlissonED/DigitalDoodle/raw/main/DigitalDoodle.apk
-7. DigitalDoodle v2 : https://github.com/AlissonED/DigitalDoodle/raw/main/DigitalDoodle%20(1).apk
-
-
 
 ### Grupo 5: 
 * Marcos André,
@@ -38,12 +35,9 @@
 * Rafael
 * Marcos Coutinho
 
-1.  Olá Mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
-2.  App n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
-3.  App Cartão de Natal: https://github.com/maninhomarcos/app-inventor/raw/main/cartao_de_natal.apk
-4.  App DigitalDoodle Protótipo: https://github.com/GamerzinBR259/lousa_digital/raw/main/RabiscoDigital3top.apk
-5.  App DigitalDoodle Final: https://github.com/GamerzinBR259/lousa_digital/raw/main/RabiscoDigital3.apk
-
+1.  olá mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
+2.  app n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
+3.  app Cartão de Natal: https://github.com/maninhomarcos/app-inventor/raw/main/cartao_de_natal.apk
 
 ### Grupo 13
 
@@ -69,7 +63,6 @@ link:https://github.com/adisonmarques/APP
 2. meu app: https://github.com/adisonmarques/meuapp/blob/main/HelloPurr%20(1).apk
 3. app bolinha: https://github.com/adisonmarques/bola/blob/main/nunes.apk
 4. app desenho: https://github.com/adisonmarques/app3/blob/main/kl.apk
-5. app4: https://github.com/adisonmarques/app4/blob/main/kl%20(1).apk
 
 # Grupo 4:
 * Jonatas
@@ -82,7 +75,6 @@ link:https://github.com/adisonmarques/APP
 * APP apk Natal link:https://github.com/jjonatasx/Atividade-10-11/raw/main/CartaodeNatal.apk
 * APP apk TalkToMe Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/TalkToMe.apk
 * APP apk BallBounce Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/BallBounce.apk
-* APP apk paintPot Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/BallBounce2.apk
 
 ### professor Edney:
 * APP ola mundo gato chato: https://github.com/profedney/atvappinventor/raw/main/HelloPurr.apk
