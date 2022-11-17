@@ -79,7 +79,10 @@ link:https://github.com/adisonmarques/APP
 * APP ola mundo gato chato: https://github.com/profedney/atvappinventor/raw/main/HelloPurr.apk
 * App DigitalDoodle - https://github.com/profedney/atvappinventor/raw/main/RabiscoDigital2.apk
 
+link tutorial dia 17/11/2022 : http://appinventor.mit.edu/explore/ai2/paintpot-part1
+
 # Grupo 12
 * Gabriel Andrade
 
 * APP Hello Purr : https://github.com/Andrade1221/HelloPurr
+
