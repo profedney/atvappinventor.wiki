@@ -7,6 +7,7 @@
 ## Integrantes:
 * Felipe  Soares;
 * Eduardo Marques;
+* Felipe alexandre;
 * Gabriela Balbino.
 
 * Repositório:https://github.com/notehg/app-mobile
