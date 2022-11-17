@@ -29,13 +29,13 @@
 ### Grupo 5: 
 * Marcos André,
 * Victor Baccon,
-* Ruan leitinhow,
-* rafael
-* marcos coutinho
+* Ruan Leitinhow,
+* Rafael
+* Marcos Coutinho
 
 1.  olá mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
 2.  app n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
-3.  app n°2 link: https://github.com/maninhomarcos/app-inventor/raw/main/cartao_de_natal.apk
+3.  app Cartão de Natal: https://github.com/maninhomarcos/app-inventor/raw/main/cartao_de_natal.apk
 
 ### Grupo 13
 
