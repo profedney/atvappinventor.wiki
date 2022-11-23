@@ -89,6 +89,6 @@ link tutorial dia 17/11/2022 : http://appinventor.mit.edu/explore/ai2/paintpot-p
 * Gabriel Andrade
 * Daniel Lucas Santos Barboza
 
-* APP Hello Purr : https://github.com/Andrade1221/HelloPurr/blob/main/HelloPurr.apk
+* APP Hello Purr : https://github.com/Andrade1221/AtividadesAppInventor/raw/main/HelloPurr.apk
 * APP Ball Bounce : https://github.com/Andrade1221/AtividadesAppInventor/raw/main/BallBounce.apk
 
