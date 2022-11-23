@@ -15,7 +15,6 @@
 
 * Cartão de natal:https://github.com/notehg/cart-o-de-natal/raw/main/natas.apk
 * APP Desenho:https://github.com/notehg/desenho/raw/main/DigitalDoodle.apk
-* Atividade BallBounce:https://github.com/notehg/BallBounce/archive/refs/heads/main.zip
 
 ### Grupo 6:
 * Alisson
@@ -87,6 +86,7 @@ link tutorial dia 17/11/2022 : http://appinventor.mit.edu/explore/ai2/paintpot-p
 
 # Grupo 12
 * Gabriel Andrade
+* Daniel Lucas Santos Barboza
 
-* APP Hello Purr : https://github.com/Andrade1221/HelloPurr
+* APP Hello Purr : https://github.com/Andrade1221/HelloPurr/blob/main/HelloPurr.apk
 
