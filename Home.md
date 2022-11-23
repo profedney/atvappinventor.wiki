@@ -27,6 +27,7 @@
 3. cartão de Natal - https://github.com/AlissonED/atividade-app/raw/main/cartao_de_natal.apk
 4. Atividade BallBounce : https://github.com/AlissonED/atividade-app/raw/main/BallBounce.apk
 5. Jogo BallBouce : https://github.com/AlissonED/ballbouce-game/raw/main/BallBounce.apk 
+6.SuricateMash : https://github.com/AlissonED/SuricateMash/raw/main/Suricate_Mash.apk
 
 ### Grupo 5: 
 * Marcos André,
