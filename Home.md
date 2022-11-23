@@ -92,4 +92,5 @@ link tutorial dia 17/11/2022 : http://appinventor.mit.edu/explore/ai2/paintpot-p
 
 * APP Hello Purr : https://github.com/Andrade1221/AtividadesAppInventor/raw/main/HelloPurr.apk
 * APP Ball Bounce : https://github.com/Andrade1221/AtividadesAppInventor/raw/main/BallBounce.apk
+* Atividade 3 : https://github.com/Andrade1221/AtividadesAppInventor/blob/main/Ativ.lua
 
