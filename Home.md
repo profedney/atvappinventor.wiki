@@ -36,10 +36,17 @@
 * Ruan Leitinhow,
 * Rafael
 * Marcos Coutinho
+*jhonatas
 
 1.  olá mundo 1 apk link: https://github.com/maninhomarcos/app-inventor
 2.  app n°1 link: https://github.com/maninhomarcos/app-inventor/raw/main/HelloPurr.apk
 3.  app Cartão de Natal: https://github.com/maninhomarcos/app-inventor/raw/main/cartao_de_natal.apk
+* Olá mundo Apk link:https://github.com/jjonatasx/Atividade-10-11
+:)
+* APP apk gatinho Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/HelloPurr.apk
+* APP apk Natal link:https://github.com/jjonatasx/Atividade-10-11/raw/main/CartaodeNatal.apk
+* APP apk TalkToMe Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/TalkToMe.apk
+* APP apk BallBounce Link:https://github.com/jjonatasx/Atividade-10-11/raw/main/BallBounce.apk
 
 ### Grupo 13
 
